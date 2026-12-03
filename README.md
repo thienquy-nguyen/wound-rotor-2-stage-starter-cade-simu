@@ -33,8 +33,11 @@ Press Play (Simulation Mode) to interact with push buttons and test.
 
 ✉️ Contact & Portfolio Thien Quy Nguyen
 Automation & Control Engineering Student | Vietnam Aviation Academy (VAA)
+
 Email: quynt.automation@gmail.com
+
 LinkedIn: Thien Quy Nguyen
+
 GitHub: thienquy-nguyen
 
 ## 📂 Repository Structure
