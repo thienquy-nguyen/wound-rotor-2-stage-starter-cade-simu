@@ -24,8 +24,11 @@ protection. Designed and simulated in **CADe SIMU**.
 
 ## 🚀 How to Run
 Download and launch CADe SIMU (Default Access Code: 4962).
+
 Clone or download this repository:
+
 Bash git clone https://github.com/thienquy-nguyen/wound-rotor-2-stage-starter-cade-simu.git. Open the wound-rotor-2-stage-starter file in CADe SIMU.
+
 Press Play (Simulation Mode) to interact with push buttons and test.
 
 ✉️ Contact & Portfolio Thien Quy Nguyen
